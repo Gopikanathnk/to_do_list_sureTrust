@@ -1,0 +1,9 @@
+.task-item.completed {
+  background: rgba(34, 197, 94, 0.12);
+  border-color: rgba(34, 197, 94, 0.25);
+}
+
+.task-item.completed .task-text {
+  text-decoration: line-through;
+  color: #bbf7d0;
+}
